@@ -17,5 +17,6 @@ with sync_playwright() as p:
     if checkBox.is_checked():
         print('This is passed wah')
     else:
-        print('This is failed')git add .
+        print('This is failed')
+    print("Playwright automation test")
     page.wait_for_timeout(3000)
